@@ -25,3 +25,5 @@ module: {
 
 entry 預設資料夾在 `./src`  
 output.path 預設資料夾在 `./dist`  
+
+[Webpack 4 更快打包，更少設定](https://medium.com/reactmaker/webpack-4-%E6%9B%B4%E5%BF%AB%E6%89%93%E5%8C%85-%E6%9B%B4%E5%B0%91%E8%A8%AD%E5%AE%9A-10ee88a82a14)  
